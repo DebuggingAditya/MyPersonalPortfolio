@@ -13,8 +13,8 @@ import {
 
 const titles = [
   "MCA Student",
-  "Full Stack Developer",
-  "React.js Developer",
+  "Software Developer",
+  "Backend Developer",
   "Problem Solver",
 ];
 
@@ -130,7 +130,7 @@ export function Hero() {
           className="mt-4 flex items-center justify-center gap-2 text-sm text-muted-foreground"
         >
           <FiMapPin size={14} className="text-primary" />
-          <span>Vadodara, Gujarat</span>
+          <span>Patna, Bihar</span>
         </motion.div>
 
         <motion.div

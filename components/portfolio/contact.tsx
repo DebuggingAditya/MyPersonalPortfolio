@@ -31,7 +31,7 @@ const contactInfo = [
   {
     icon: FiMapPin,
     label: "Location",
-    value: "Vadodara, Gujarat",
+    value: "Patna, Bihar",
     href: null,
   },
   {

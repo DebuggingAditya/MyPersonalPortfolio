@@ -38,10 +38,33 @@ const projects = [
   githubUrl: "https://github.com/DebuggingAditya",
 },
 {
-  title: "Expense Tracker",
+    title: "URL Auditor",
+    description:
+      "echnical SEO & Web Health Auditor is a full-stack web application designed to perform real-time performance and SEO audits for any website. By analyzing user-submitted URLs, the application inspects critical metrics—including HTTP status codes, server response latency, meta tags, H1 heading structures, body word counts, and missing image alt attributes—delivering an actionable visual health report.",
+    techStack: ["Node.js", "SEO", "Javascript", "React.js", "Express.js", "Jest", "Axios",],
+    githubUrl: "https://github.com/DebuggingAditya",
+  },
+{
+  title: "NextJS Landing Page",
   description:
-    "The Expense Tracker is a digital solution designed to help users manage their personal or professional finances efficiently. It allows users to record daily expenses, categorize them, and analyze their spending habits over time.",
-  techStack: ["ReactJS", ".NET", "SQL Server"],
+    "DevLanding is a modern, clean, and fully responsive landing page web application built with Next.js (App Router) and Tailwind CSS. It showcases a high-converting landing page layout featuring a hero section, feature highlights, mobile-responsive drawer navigation, and dynamic client-side REST API integration that fetches and renders live post cards asynchronously.",
+  techStack: ["Next.js", "React.js", "JavaScript", "Node.js", "Tailwind CSS", "REST API"],
+  liveUrl: "https://nextjs-landing-page-steel.vercel.app/",
+  githubUrl: "https://github.com/DebuggingAditya",
+},
+{
+  title: "AI Task Platform",
+  description:
+    "AI Task Processing Platform is a scalable, distributed full-stack web application designed to process long-running tasks asynchronously without blocking the main web server. The platform features secure user authentication (JWT), an interactive frontend dashboard for task creation and real-time status tracking, and a background microservice architecture powered by Redis and a Python worker to execute heavy jobs efficiently.",
+  techStack: ["React.js", "Tailwind CSS", "Axios", "Node.js", "Express.js", "MongoDB", "Redis", "Python"],
+  liveUrl: null,
+  githubUrl: "https://github.com/DebuggingAditya",
+},
+{
+  title: "Full Stack Product Dashboard",
+  description:
+    "Full-Stack Product Dashboard is a responsive web application designed for seamlessly managing products in a database. It features a complete CRUD (Create, Read, Update, Delete) architecture, allowing users to view product listings, fetch detailed information for specific items, add new products via dynamic forms, and modify or delete existing entries. The application connects a modern dynamic frontend with a robust RESTful API backend for fast, real-time data flow.",
+  techStack: ["React.js", "Tailwind CSS", "Axios", "Node.js", "Express.js", "MongoDB", "React Router DOM", "REST API"],
   liveUrl: null,
   githubUrl: "https://github.com/DebuggingAditya",
 },
